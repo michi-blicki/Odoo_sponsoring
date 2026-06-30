@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="sponsoring.list">
+      <field name="name">sponsoring list</field>
+      <field name="model">sponsoring.sponsoring</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="sponsoring.action_window">
+      <field name="name">sponsoring window</field>
+      <field name="res_model">sponsoring.sponsoring</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="sponsoring.action_server">
+      <field name="name">sponsoring server</field>
+      <field name="model_id" ref="model_sponsoring_sponsoring"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="sponsoring" id="sponsoring.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="sponsoring.menu_1" parent="sponsoring.menu_root"/>
+    <menuitem name="Menu 2" id="sponsoring.menu_2" parent="sponsoring.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="sponsoring.menu_1_list" parent="sponsoring.menu_1"
+              action="sponsoring.action_window"/>
+    <menuitem name="Server to list" id="sponsoring" parent="sponsoring.menu_2"
+              action="sponsoring.action_server"/>
+-->
+  </data>
+</odoo>
